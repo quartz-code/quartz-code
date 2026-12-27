@@ -1,14 +1,10 @@
 {
  "since": 2021,
- "year_total": 600,
+ "year_total": 601,
  "commits_year": 249,
  "prs_merged": 21,
  "streak_longest": 7,
  "weeks": [
-  {
-   "start": "2025-12-21",
-   "count": 0
-  },
   {
    "start": "2025-12-28",
    "count": 0
@@ -215,7 +211,11 @@
   },
   {
    "start": "2026-12-20",
-   "count": 37
+   "count": 38
+  },
+  {
+   "start": "2026-12-27",
+   "count": 0
   }
  ]
 }
